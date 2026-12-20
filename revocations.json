@@ -1,6 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T09:42:02+00:00",
-  "revoked_keys": [],
-  "signature": "b52d18e16832d34cf0e67d9525b19d24c546c73ae90e323b00f53cfbb2c0a560"
+  "updated_at": "2026-12-20T11:15:37+00:00",
+  "revoked_keys": [
+    "081ea01f3d801319e894804745e914c91e8d569c66ca4fe03ee54bea379f2c49"
+  ],
+  "signature": "425adca616180c3df39b2b272a5169292ea4ab8707a127df58e060142e8d4c14"
 }
