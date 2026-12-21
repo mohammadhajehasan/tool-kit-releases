@@ -1,27 +1,6 @@
 {
-  "version": 1,
-  "updated_at": "2026-12-21T09:31:18+00:00",
   "entries": {
-    "2d749ffa66c03fc1c5b1f0977dab0c3ecac470fef2b8870bcd685a78a1cdb911": [
-      "compress",
-      "split",
-      "merge",
-      "convert",
-      "pdf2img",
-      "extract",
-      "export",
-      "ocr",
-      "pages",
-      "stamp",
-      "protect",
-      "repair",
-      "diff",
-      "ai",
-      "archive",
-      "info",
-      "developer"
-    ],
-    "e6bb57b37b5b3f8afcae363f577a69489278c96c5770b265f51e65fb3617ed21": [
+    "0f2ab7239fcbf50742d95b525af25f04c8650e9a005ec3b5c45029eecc579db5": [
       "compress",
       "split",
       "merge",
@@ -78,6 +57,44 @@
       "info",
       "developer"
     ],
+    "2a70de84881e0ec3e20272856f8a1e10e504287076f880b71391f1d30def6c29": [
+      "compress",
+      "split",
+      "merge",
+      "convert",
+      "pdf2img",
+      "extract",
+      "export",
+      "ocr",
+      "pages",
+      "stamp",
+      "protect",
+      "repair",
+      "diff",
+      "ai",
+      "archive",
+      "info",
+      "developer"
+    ],
+    "2d749ffa66c03fc1c5b1f0977dab0c3ecac470fef2b8870bcd685a78a1cdb911": [
+      "compress",
+      "split",
+      "merge",
+      "convert",
+      "pdf2img",
+      "extract",
+      "export",
+      "ocr",
+      "pages",
+      "stamp",
+      "protect",
+      "repair",
+      "diff",
+      "ai",
+      "archive",
+      "info",
+      "developer"
+    ],
     "8b034052ec09b2fcf71b5fbf06dbd015f0a3c2d19b7a44997c4326d7e390c498": [
       "compress",
       "split",
@@ -116,26 +133,7 @@
       "info",
       "developer"
     ],
-    "0f2ab7239fcbf50742d95b525af25f04c8650e9a005ec3b5c45029eecc579db5": [
-      "compress",
-      "split",
-      "merge",
-      "convert",
-      "pdf2img",
-      "extract",
-      "export",
-      "ocr",
-      "pages",
-      "stamp",
-      "protect",
-      "repair",
-      "diff",
-      "ai",
-      "archive",
-      "info",
-      "developer"
-    ],
-    "2a70de84881e0ec3e20272856f8a1e10e504287076f880b71391f1d30def6c29": [
+    "e6bb57b37b5b3f8afcae363f577a69489278c96c5770b265f51e65fb3617ed21": [
       "compress",
       "split",
       "merge",
@@ -155,5 +153,7 @@
       "developer"
     ]
   },
-  "signature": "70f4d403e686aed14b6aeb69cf78bff70e33c002940f054217250cab249f7622"
+  "signature": "8feeaa9878a05a655d541f2c7d1d151fe903ad7273dfb2af49a0cda00e41b9c7",
+  "updated_at": "2026-12-21T10:20:51+00:00",
+  "version": 1
 }
