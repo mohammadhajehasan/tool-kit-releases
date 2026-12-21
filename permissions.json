@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T09:21:14+00:00",
+  "updated_at": "2026-12-21T09:30:27+00:00",
   "entries": {
     "2d749ffa66c03fc1c5b1f0977dab0c3ecac470fef2b8870bcd685a78a1cdb911": [
       "compress",
@@ -139,5 +139,5 @@
       "developer"
     ]
   },
-  "signature": "8c29c39a3b69974a812b53c51f4869ffc60d1897e22f9535b7e91cbbd81417da"
+  "signature": "4dd29fb32dcaec9b87261c40cd15435620027bee3d6c26d4ad5d8b55d6343184"
 }
