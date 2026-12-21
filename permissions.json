@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T09:30:27+00:00",
+  "updated_at": "2026-12-21T09:31:18+00:00",
   "entries": {
     "2d749ffa66c03fc1c5b1f0977dab0c3ecac470fef2b8870bcd685a78a1cdb911": [
       "compress",
@@ -60,7 +60,23 @@
       "developer"
     ],
     "283a59588bd6c1e06c9e84b94f6a958aa512b325d9d09b0f1f4f6ac64557a73c": [
-      "compress"
+      "compress",
+      "split",
+      "merge",
+      "convert",
+      "pdf2img",
+      "extract",
+      "export",
+      "ocr",
+      "pages",
+      "stamp",
+      "protect",
+      "repair",
+      "diff",
+      "ai",
+      "archive",
+      "info",
+      "developer"
     ],
     "8b034052ec09b2fcf71b5fbf06dbd015f0a3c2d19b7a44997c4326d7e390c498": [
       "compress",
@@ -139,5 +155,5 @@
       "developer"
     ]
   },
-  "signature": "4dd29fb32dcaec9b87261c40cd15435620027bee3d6c26d4ad5d8b55d6343184"
+  "signature": "70f4d403e686aed14b6aeb69cf78bff70e33c002940f054217250cab249f7622"
 }
