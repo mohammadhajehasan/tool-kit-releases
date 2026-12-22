@@ -114,6 +114,25 @@
       "info",
       "developer"
     ],
+    "8dad0bfb871898a072d4e3b688df9d621b7cd103ddbd461bcc84b9bca6c81264": [
+      "compress",
+      "split",
+      "merge",
+      "convert",
+      "pdf2img",
+      "extract",
+      "export",
+      "ocr",
+      "pages",
+      "stamp",
+      "protect",
+      "repair",
+      "diff",
+      "ai",
+      "archive",
+      "info",
+      "developer"
+    ],
     "e171b877b414b9fc6fde0df08399a10239942089061a8ba0f1ef09bd1676b7cc": [
       "compress",
       "split",
@@ -153,7 +172,7 @@
       "developer"
     ]
   },
-  "signature": "12e6cde8447a55a87273e5781a1c8f3a93f0b36d02360a073c07ad5e992f9aff",
-  "updated_at": "2026-12-21T11:55:24+00:00",
+  "signature": "030ca5c20e8e9941951320bc86352e89b32929a8f3d7115db9015ae87d29d09c",
+  "updated_at": "2026-12-22T12:40:24+00:00",
   "version": 1
 }
