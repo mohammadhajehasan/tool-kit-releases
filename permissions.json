@@ -181,6 +181,10 @@
       "info",
       "developer"
     ],
+    "ad1c771400c8fe1e9f5682bfce768956cf2ae16c61b24db0df2ff1e5d9269219": [
+      "compress",
+      "api"
+    ],
     "c1315c59a8eaf29be2b76af71eec45058ec5367da5a0d57f9eb1dbc28f71a7bd": [
       "compress",
       "split",
@@ -239,7 +243,7 @@
       "developer"
     ]
   },
-  "signature": "213738369b7cdfc3f26998a48806e45ef6c4d72dfe94b5381737e9d76bbff73c",
-  "updated_at": "2026-12-29T12:32:16+00:00",
+  "signature": "38bc5cf56c0bd27c7814154da2f32eced221d5d5c75b8d41e0d6c0a54c9535c2",
+  "updated_at": "2026-12-29T12:32:26+00:00",
   "version": 1
 }
